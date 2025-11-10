@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Made in Данил "Dany_fck"</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <script defer src="./js/script.js"></script>
+  </head>
+  <body>
+    <main>
+      <div class="wrapper__container">
+        <!-- Первая секция -->
+        <section class="section__first">
+          <h1 class="section__first-text first">Привет!</h1>
+          <div class="line"></div>
+
+          <h2 class="section__first-text second">Давай познакомимся?</h2>
+          <div class="line"></div>
+
+          <h2 class="section__first-text third">Ты выглядишь очень мило!</h2>
+          <div class="line"></div>
+        </section>
+
+        <!-- Вторая секция -->
+        <section class="section__second">
+          <div class="box">
+            <input
+              type="checkbox"
+              id="go"
+              class="box__input box__input--green"
+            />
+            <label for="go" class="box__text">Давай!</label>
+          </div>
+
+          <div class="box">
+            <input
+              type="checkbox"
+              id="not-cute"
+              class="box__input box__input--red"
+            />
+            <label for="not-cute" class="box__text">Я не милая!</label>
+          </div>
+        </section>
+
+        <!-- Рейтинг -->
+        <section class="rating">
+          <form action="#" name="star-rating-form">
+            <h1 id="title" class="call-to-action-text">Оцени оригинальность</h1>
+            <div class="star-wrap">
+              <input
+                class="star"
+                checked
+                type="radio"
+                value="-1"
+                id="skip-star"
+                name="star-radio"
+                autocomplete="off"
+              />
+              <label class="star-label hidden"></label>
+              <input
+                class="star"
+                type="radio"
+                id="st-1"
+                value="1"
+                name="star-radio"
+                autocomplete="off"
+              />
+              <label class="star-label" for="st-1">
+                <div class="star-shape"></div>
+              </label>
+              <input
+                class="star"
+                type="radio"
+                id="st-2"
+                value="2"
+                name="star-radio"
+                autocomplete="off"
+              />
+              <label class="star-label" for="st-2">
+                <div class="star-shape"></div>
+              </label>
+              <input
+                class="star"
+                type="radio"
+                id="st-3"
+                value="3"
+                name="star-radio"
+                autocomplete="off"
+              />
+              <label class="star-label" for="st-3">
+                <div class="star-shape"></div>
+              </label>
+              <input
+                class="star"
+                type="radio"
+                id="st-4"
+                value="4"
+                name="star-radio"
+                autocomplete="off"
+              />
+              <label class="star-label" for="st-4">
+                <div class="star-shape"></div>
+              </label>
+              <input
+                class="star"
+                type="radio"
+                id="st-5"
+                value="5"
+                name="star-radio"
+                autocomplete="off"
+              />
+              <label class="star-label" for="st-5">
+                <div class="star-shape"></div>
+              </label>
+              <label class="skip-button" for="skip-star"> &times; </label>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>Copyright Данил - telegram: @dany_fck</p>
+    </footer>
+  </body>
+</html>
